@@ -1,0 +1,10 @@
+[
+  {
+    "module": "Account Settings",
+    "Description": "Tools for managing account preferences, privacy, and security.",
+    "Submodules": {
+      "Change Username": "Steps to update username and profile details.",
+      "Deactivate Account": "Temporarily disable or permanently delete account."
+    }
+  }
+]
